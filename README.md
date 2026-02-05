@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Hi, I'm Marian
 
-<!--
-**MarianH05/MarianH05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Aerospace Engineering student | Propulsion & CFD  | IPhO medalist
+💻 MATLAB • Python • ANSYS • OpenFOAM
 
-Here are some ideas to get you started:
+## 🔬 Main Interests
+- Computational Fluid Dynamics
+- Numerical Simulation
+- Heat Transfer
+- Orbital Mechanics
+- Propulsion Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Projects
+- 🔹 Electric Field Simulation (MATLAB)
+- 🔹 N-Body Solar System Model
+- 🔹 Convection & Radiation Analysis
+- 🔹 Projectile due to drag and no drag
+
+## 📈 Currently Learning
+- Advanced CFD
+- Python for Scientific Computing
+- Optimization Methods
+
+## 📫 Contact
+- LinkedIn: https://www.linkedin.com/in/marian-hariton-6219653aa/
