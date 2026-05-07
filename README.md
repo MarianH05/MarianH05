@@ -10,6 +10,7 @@
 - Propulsion
 
 ## 🚀 Projects
+- Laval Nozzle simulation
 - Electric Field Simulation  
 - N-Body Solar System Model  
 - Projectile with drag and without
